@@ -9,7 +9,7 @@ The purpose of this project is to develop a method to detect and classify two Ha
 ![spreadsheet](https://user-images.githubusercontent.com/122486328/213350720-6c1d4892-bcfb-441e-9828-5b6ec7589eca.PNG)
 
 
-## Step 1
+## Step 1 - Run Detector
 
 Run detector in PAMGuard using the (HIblackfish_2022.psfx) file. The settings are ready to run for SanctSound moored deployments however you will need to change the following settings:
 1. Binary storage location
@@ -20,4 +20,4 @@ Refer to the protocol for step-by-step instructions.
 For the full list of settings, refer to the full protocol HERE.
 
 
-## Step 2
+## Step 2 - PAMpal (Data Packaging/Plotting of Detections)
