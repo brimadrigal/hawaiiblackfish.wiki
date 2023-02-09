@@ -11,10 +11,15 @@ The purpose of this project is to develop a method to detect and classify two Ha
 
 ## Step 1 - Run PAMGuard Detector
 
-Run detector in PAMGuard using the (HIblackfish_2022_48kHz.psfx) file. The settings are ready to run for SanctSound moored deployments sampling at 48 kHz however you will need to change the following settings:
+Run detector in PAMGuard using the (HIblackfish_2022_48kHz.psfx) file. The settings are ready to run for SanctSound moored deployments sampling at 48 kHz however you will need to change the following settings each time to run a new deployment:
+
 1. Binary storage location
 2. Database Selection
-3. Sound Acquisition location (will need to input specific deployment information - refer to step 6 & 7 in the protocol below)
+3. Sound Acquisition location 
+4. Hydrophone array settings(will need to input specific deployment information - refer to step 6 & 7 in the protocol below)
+
+If you are running consecutive 15 day chunks of a long deployment, you only have to change:
+3. Sound Acquisition location (will change for each subfolder of files containing a 15 day chunk of data)
 
 Refer to the [Quick and Easy protocol](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx) for step-by-step instructions.
 For the full list of settings, refer to the full protocol [HERE](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardDetector_Protocol_Madrigal.docx).
