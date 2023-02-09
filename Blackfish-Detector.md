@@ -45,7 +45,7 @@ Input times into a CSV file. Format must match example template (5 columns: star
 Open the R project _Analysis.Rproj_
 [Location: DISSERTATION > CHAP 3 > Analysis]
 
-**Code Running Order**
+**Code Workflow**
 
 _**STEP 3A**_
 Run 00_create_acoustic_study.R
