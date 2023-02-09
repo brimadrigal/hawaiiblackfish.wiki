@@ -23,15 +23,15 @@ For the full list of settings, refer to the full protocol [HERE](https://github.
 ## Step 2 - Extract events in PAMGuard Viewer Mode
 
 Record start and end times of each "species" encounter in the following categories:
-B_blackfish
-D_delphinid
-M_novaeangliae
-S_sonar
-MB_humpbackblackfish
-MD_humpbackdelphinid
-BS_blackfishsonar
-MS_humpbacksonar
-MDS_humpbackdelphinidsonar
+*B_blackfish
+*D_delphinid
+*M_novaeangliae
+*S_sonar
+*MB_humpbackblackfish
+*MD_humpbackdelphinid
+*BS_blackfishsonar
+*MS_humpbacksonar
+*MDS_humpbackdelphinidsonar
 
 Input times into a CSV file. Format must match example template. All times are in UTC. Refer to the [Quick and Easy Protocol](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx)
 
