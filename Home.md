@@ -16,7 +16,7 @@ Run detector in PAMGuard using the (HIblackfish_2022_48kHz.psfx) file. The setti
 2. Database Selection
 3. Sound Acquisition location (will need to input specific deployment information - refer to step 6 & 7 in the protocol below)
 
-Refer to the protocol for step-by-step instructions.
+Refer to the [protocol](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx) for step-by-step instructions.
 For the full list of settings, refer to the full protocol [HERE](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardDetector_Protocol_Madrigal.docx).
 
 
