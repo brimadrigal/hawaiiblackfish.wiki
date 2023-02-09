@@ -45,13 +45,14 @@ Input times into a CSV file. Format must match example template (5 columns: star
 Open the R project _Analysis.Rproj_
 [Location: DISSERTATION > CHAP 3 > Analysis]
 
-### Code Running Order
-**STEP 3A**
+**Code Running Order**
+
+_**STEP 3A**_
 Run 00_create_acoustic_study.R
 For a new deployment - modify location of data (dB), location of binaries (bin), and location of csv file with events (events). 
 
 Once you have run the code and have your data file, save as a workspace (RData file) so you can open it easily and quickly since it takes approx. 6 hours to recreate. For Kauai HI04_02 test deployment, open _Datafile_odontoceteonly_2.8.23.RData_
 
-**STEP 3B**
+_**STEP 3B**_
 Run 01_analyze_acousticstudy.R
 
