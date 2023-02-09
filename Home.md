@@ -11,7 +11,7 @@ The purpose of this project is to develop a method to detect and classify two Ha
 
 ## Step 1 - Run Detector
 
-Run detector in PAMGuard using the (HIblackfish_2022.psfx) file. The settings are ready to run for SanctSound moored deployments however you will need to change the following settings:
+Run detector in PAMGuard using the (HIblackfish_2022_48kHz.psfx) file. The settings are ready to run for SanctSound moored deployments however you will need to change the following settings:
 1. Binary storage location
 2. Database Selection
 3. Sound Acquisition location (will need to input specific deployment information - refer to step 6 & 7 in the protocol below)
@@ -21,3 +21,7 @@ For the full list of settings, refer to the full protocol HERE.
 
 
 ## Step 2 - PAMpal (Data Packaging/Plotting of Detections)
+Open the R project Analysis.Rproj
+[Location: DISSERTATION > CHAP 3 > Analysis]
+
+
