@@ -11,7 +11,7 @@ The purpose of this project is to develop a method to detect and classify two Ha
 
 ## Step 1 - Run PAMGuard Detector
 
-Run detector in PAMGuard using the (HIblackfish_2022_48kHz.psfx) file. The settings are ready to run for SanctSound moored deployments sampling at 48 kHz however you will need to change the following settings each time to run a new deployment:
+Run detector in PAMGuard using the (_HIblackfish_2022_48kHz.psfx_) file. The settings are ready to run for SanctSound moored deployments sampling at 48 kHz however you will need to change the following settings each time to run a new deployment:
 
 1. Binary storage location
 2. Database Selection
@@ -42,7 +42,7 @@ Record start and end times of each "species" encounter in the following categori
 Input times into a CSV file. Format must match example template (5 columns: start, end, species, id, sr, dB). All times are in UTC. Refer to the [Quick and Easy Protocol](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx)
 
 ## Step 3 - PAMpal (Data Packaging/Plotting of Detections)
-Open the R project Analysis.Rproj
+Open the R project _Analysis.Rproj_
 [Location: DISSERTATION > CHAP 3 > Analysis]
 
 ### Code Running Order
@@ -50,7 +50,7 @@ Open the R project Analysis.Rproj
 Run 00_create_acoustic_study.R
 For a new deployment - modify location of data (dB), location of binaries (bin), and location of csv file with events (events). 
 
-Once you have run the code and have your data file, save as a workspace (RData file) so you can open it easily and quickly since it takes approx. 6 hours to recreate. For Kauai HI04_02 test deployment, open Datafile_odontoceteonly_2.8.23.RData
+Once you have run the code and have your data file, save as a workspace (RData file) so you can open it easily and quickly since it takes approx. 6 hours to recreate. For Kauai HI04_02 test deployment, open _Datafile_odontoceteonly_2.8.23.RData_
 
 **STEP 3B**
 Run 01_analyze_acousticstudy.R
