@@ -27,7 +27,12 @@ For the full list of settings, refer to the full protocol [HERE](https://github.
 
 ## Step 2 - Extract events in PAMGuard Viewer Mode
 
-Record start and end times of each "species" encounter in the following categories:
+Manually analyze detections in PAMGuard Viewer Mode. Record start and end times of each "species" encounter based on the Whistle & Moan Detector panel. Blackfish can be distinguished from delphinid from their frequency difference (image below)
+
+![DetectorExample](https://user-images.githubusercontent.com/122486328/217702824-d2878cbc-0782-49f6-bf94-c07fcda97c63.png)
+
+
+"Species" encounters can be divided in the following categories:
 
 * B_blackfish
 * D_delphinid
