@@ -46,6 +46,8 @@ Manually analyze detections in PAMGuard Viewer Mode. Record start and end times 
 
 Input times into a CSV file. Format must match example template (5 columns: start, end, species, id, sr, dB). All times are in UTC. Refer to the [Quick and Easy Protocol](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx)
 
+![table_example](https://user-images.githubusercontent.com/122486328/217706834-d74f7964-aed4-49a9-83f3-257028a32c25.PNG)
+
 ## Step 3 - PAMpal (Data Packaging/Plotting of Detections)
 Open the R project **_Analysis.Rproj_**
 [Location: DISSERTATION > CHAP 3 > Analysis]
