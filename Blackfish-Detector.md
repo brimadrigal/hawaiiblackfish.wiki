@@ -47,17 +47,17 @@ Manually analyze detections in PAMGuard Viewer Mode. Record start and end times 
 Input times into a CSV file. Format must match example template (5 columns: start, end, species, id, sr, dB). All times are in UTC. Refer to the [Quick and Easy Protocol](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx)
 
 ## Step 3 - PAMpal (Data Packaging/Plotting of Detections)
-Open the R project _Analysis.Rproj_
+Open the R project **_Analysis.Rproj_**
 [Location: DISSERTATION > CHAP 3 > Analysis]
 
 **Code Workflow**
 
 _**STEP 3A**_
-Run _00_create_acoustic_study.R_
+Run **_00_create_acoustic_study.R_**
 For a new deployment - modify location of data (dB), location of binaries (bin), and location of csv file with events (events). 
 
-Once you have run the code and have your data file, save as a workspace (RData file) so you can open it easily and quickly since it takes approx. 6 hours to recreate. For Kauai HI04_02 test deployment, open _Datafile_odontoceteonly_2.8.23.RData_
+Once you have run the code and have your data file, save as a workspace (RData file) so you can open it easily and quickly since it takes approx. 6 hours to recreate. For Kauai HI04_02 test deployment, open **_Datafile_odontoceteonly_2.8.23.RData_**
 
 _**STEP 3B**_
-Run _01_analyze_acousticstudy.R_
+Run **_01_analyze_acousticstudy.R_**
 
