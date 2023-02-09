@@ -46,12 +46,12 @@ Open the R project Analysis.Rproj
 [Location: DISSERTATION > CHAP 3 > Analysis]
 
 ### Code Running Order
-#### STEP 3A
+**STEP 3A**
 Run 00_create_acoustic_study.R
 For a new deployment - modify location of data (dB), location of binaries (bin), and location of csv file with events (events). 
 
 Once you have run the code and have your data file, save as a workspace (RData file) so you can open it easily and quickly since it takes approx. 6 hours to recreate. For Kauai HI04_02 test deployment, open Datafile_odontoceteonly_2.8.23.RData
 
-#### STEP 3B
+**STEP 3B**
 Run 01_analyze_acousticstudy.R
 
