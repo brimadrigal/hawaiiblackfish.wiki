@@ -18,8 +18,7 @@ Run detector in PAMGuard using the (_HIblackfish_2022_48kHz.psfx_) file. The set
 3. Sound Acquisition location 
 4. Hydrophone array settings(will need to input specific deployment information - refer to step 6 & 7 in the protocol below)
 
-If you are running consecutive 15 day chunks of a long deployment, you only have to change:
-3. Sound Acquisition location (will change for each subfolder of files containing a 15 day chunk of data)
+If you are running consecutive 15 day chunks of a long deployment, you only have to change: Sound Acquisition location (will change for each subfolder of files containing a 15 day chunk of data)
 
 Refer to the [Quick and Easy protocol](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx) for step-by-step instructions.
 For the full list of settings, refer to the full protocol [HERE](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardDetector_Protocol_Madrigal.docx).
@@ -61,4 +60,3 @@ Once you have run the code and have your data file, save as a workspace (RData f
 
 _**STEP 3B.**_
 Run **_01_analyze_acousticstudy.R_**
-
