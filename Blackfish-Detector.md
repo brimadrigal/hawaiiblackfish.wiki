@@ -53,10 +53,13 @@ Open the R project **_Analysis.Rproj_**
 **Code Workflow**
 
 _**STEP 3A.**_
-Run **_00_create_acoustic_study.R_**
+Open **_00_create_acoustic_study.R_**
 For a new deployment - modify location of data (dB), location of binaries (bin), and location of csv file with events (events). 
 
 Once you have run the code and have your data file, save as a workspace (RData file) so you can open it easily and quickly since it takes approx. 6 hours to recreate because there are so many detections (millions of detections in a single deployment). For Kauai HI04_02 test deployment, open **_Datafile_odontoceteonly_2.8.23.RData_**
 
 _**STEP 3B.**_
-Run **_01_analyze_acousticstudy.R_**
+Open **_01_analyze_clicks_acoustic_study.R_** to run click data and make plots with click data.
+Open **_02_analyze_whistles_acoustic_study.R_** to run whistle data and make plots with whistle data.
+
+The **_03_PCA_analysis.R_** script allows you to run a Principle Component Analysis (PCA) to assess trends across variables.
