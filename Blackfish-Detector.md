@@ -62,4 +62,4 @@ _**STEP 3B.**_
 Open **_01_analyze_clicks_acoustic_study.R_** to run click data and make plots with click data.
 Open **_02_analyze_whistles_acoustic_study.R_** to run whistle data and make plots with whistle data.
 
-The **_03_PCA_analysis.R_** script allows you to run a Principle Component Analysis (PCA) to assess trends across variables.
+The **_03_PCA_analysis.R_** script allows you to run a Principle Component Analysis (PCA) to assess relationships between variables.
