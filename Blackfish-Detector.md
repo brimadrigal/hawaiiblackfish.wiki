@@ -56,10 +56,15 @@ _**STEP 3A.**_
 Open **_00_create_acoustic_study.R_**
 For a new deployment - modify location of data (dB), location of binaries (bin), and location of csv file with events (events). 
 
-Once you have run the code and have your data file, save as a workspace (RData file) so you can open it easily and quickly since it takes approx. 6 hours to recreate because there are so many detections (millions of detections in a single deployment). For Kauai HI04_02 test deployment, open **_Datafile_odontoceteonly_2.16.23.RData_** which includes both an acoustic study for the blackfish/delphinid (data) and the melon-headed whale data (data_peps).
+Once you have run the code and have your data file, save as a workspace (RData file) so you can open it easily and quickly since it takes approx. 6 hours to recreate because there are so many detections (millions of detections in a single deployment). For Kauai HI04_02 test deployment, open **_Datafile_odontoceteonly_2.16.23.RData_** which includes both an acoustic study for the blackfish/delphinid (data) and the melon-headed whale data (data_peps). **_00_create_acoustic_study_pepsonly.R_** can be used to extract peps data only.
 
 _**STEP 3B.**_
 Open **_01_analyze_clicks_acoustic_study.R_** to run click data and make plots with click data.
 Open **_02_analyze_whistles_acoustic_study.R_** to run whistle data and make plots with whistle data.
 
 The **_03_PCA_analysis.R_** script allows you to run a Principle Component Analysis (PCA) to assess relationships between variables.
+
+## Step 4 - BANTER (Bio-Acoustic eveNT classifiER)
+Open **_04_BANTER.R_** to run classifier. Will be using data S4 variable created in step 3 using **_00_create_acoustic_study.R_** code
+
+Need atleast 2 events in each category to classify
