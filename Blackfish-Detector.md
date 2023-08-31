@@ -16,9 +16,9 @@ Run detector in PAMGuard using the (_HIblackfish_2022_48kHz.psfx_) file. The set
 1. Binary storage location
 2. Database Selection
 3. Sound Acquisition location 
-4. Hydrophone array settings(will need to input specific deployment information - refer to step 6 & 7 in the protocol below)
+4. Hydrophone array settings (will need to input specific deployment information - refer to step 6 & 7 in the protocol below)
 
-If you are running consecutive 15 day chunks of a long deployment, you only have to change: Sound Acquisition location (will change for each subfolder of files containing a 15 day chunk of data)
+If you are running consecutive 15 day chunks of a long deployment, you only have to change: Sound Acquisition location (will change for each subfolder of files containing a different 15 day chunk of data)
 
 Refer to the [Quick and Easy protocol](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx) for step-by-step instructions.
 For the full list of settings, refer to the full protocol [HERE](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardDetector_Protocol_Madrigal.docx).
@@ -43,6 +43,8 @@ Manually analyze detections in PAMGuard Viewer Mode. Record start and end times 
 * MDS_humpbackdelphinidsonar
 
 Input times into a CSV file. Format must match example template (5 columns: start, end, species, id, sr, dB). All times are in UTC. Refer to the [Quick and Easy Protocol](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx)
+Save csv name as deployment_Events_odontocetes
+Will need to create a version that has 3 hour or less bins so PAMpal can process. 
 
 ![table_example](https://user-images.githubusercontent.com/122486328/217706834-d74f7964-aed4-49a9-83f3-257028a32c25.PNG)
 
