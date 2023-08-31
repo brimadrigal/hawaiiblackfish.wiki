@@ -43,8 +43,8 @@ Manually analyze detections in PAMGuard Viewer Mode. Record start and end times 
 * MDS_humpbackdelphinidsonar
 
 1. Input times into a CSV file. Format must match example template (5 columns: start, end, species, id, sr, dB). All times are in UTC. Refer to the [Quick and Easy Protocol (https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx) 
-2. Save csv name as deployment_"Events"_"odontocetes"
-3. Create a csv file version that has 3 hour or less bins so PAMpal can process. Rename - deployment_"Events"_"odontocetes_3hr". THis will be the final file input into the PAMpal code. 
+2. Save csv name as deployment_"Events"_"odontocetes" [e.g., HI04_02_Events_odontocetes]
+3. Create a csv file version that has 3 hour or less bins so PAMpal can process. Rename - deployment_"Events"_"odontocetes_3hr". [e.g., HI04_02_Events_odontocetes_3hr] This will be the final file input into the PAMpal code. 
 
 ![table_example](https://user-images.githubusercontent.com/122486328/217706834-d74f7964-aed4-49a9-83f3-257028a32c25.PNG)
 
