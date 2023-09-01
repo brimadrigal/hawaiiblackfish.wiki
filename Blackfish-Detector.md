@@ -28,7 +28,7 @@ For the full list of settings, refer to the full protocol [HERE](https://github.
 1. Open PAMGuard Viewer Mode to manually analyze detections. 
 2. Import audio so you can view spectrograms. Settings > Sound Acquisition. Check "Use offline files" box. Browse and find location of audio, Click OK.
 3. Open "Spectrogram" tab and if you don't see the spectrogram right away (click on blue right arrows in the lower right hand corner) and it will usually start working if it is delayed. Increase time window to 1 minute (using up/down arrows in lower right hand corner). Make sure this is consistent with the Click Detector. Click on "Click Detector" tab, increase time to 1 minute (using up/down arrows in lower right hand corner). [If the time windows don't match, they won't synchronize and move together.] Before proceeding, confirm that date/time in the upper left hand corner is the same for each tab.
-4. Minimize all panels except for 3 panels: Click Detector - Clicks, Whistle and Moan Detector - Contours and Burst pulse - Contours
+4. Open the  "Data Map" tab. Minimize all panels except for 3 panels: Click Detector - Clicks, Whistle and Moan Detector - Contours and Burst pulse - Contours. Confirm the scale in the upper right hand corner is set to 20 pixels/hour.
 5. Now you are ready to manually review! 
 *Record start and end times of each "species" encounter based on the **Whistle & Moan Detector panel**. Blackfish can be distinguished from delphinid from their frequency difference (image below)
 
@@ -46,9 +46,9 @@ For the full list of settings, refer to the full protocol [HERE](https://github.
 * MS_humpbacksonar
 * MDS_humpbackdelphinidsonar
 
-1. Input times into a CSV file. Format must match example template (5 columns: start, end, species, id, sr, dB). All times are in UTC. Refer to the [Quick and Easy Protocol (https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx) 
-2. Save csv name as deployment_"Events"_"odontocetes" [e.g., HI04_02_Events_odontocetes]
-3. Create a csv file version that has 3 hour or less bins so PAMpal can process. Rename - deployment_"Events"_"odontocetes_3hr". [e.g., HI04_02_Events_odontocetes_3hr] This will be the final file input into the PAMpal code. 
+6. Input times into a CSV file. Format must match example template (5 columns: start, end, species, id, sr, dB). All times are in UTC. Refer to the [Quick and Easy Protocol (https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx) 
+7. Save csv name as deployment_"Events"_"odontocetes" [e.g., HI04_02_Events_odontocetes]
+8. Create a csv file version that has 3 hour or less bins so PAMpal can process. Rename - deployment_"Events"_"odontocetes_3hr". [e.g., HI04_02_Events_odontocetes_3hr] This will be the final file input into the PAMpal code. 
 
 ![table_example](https://user-images.githubusercontent.com/122486328/217706834-d74f7964-aed4-49a9-83f3-257028a32c25.PNG)
 
