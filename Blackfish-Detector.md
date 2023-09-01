@@ -21,12 +21,16 @@ Run detector in PAMGuard using the (_HIblackfish_2022_48kHz.psfx_) file. The set
 If you are running consecutive 15 day chunks of a long deployment, you only have to change: Sound Acquisition location (will change for each subfolder of files containing a different 15 day chunk of data)
 
 Refer to the [Quick and Easy protocol](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx) for step-by-step instructions.
-For the full list of settings, refer to the full protocol [HERE](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardDetector_Protocol_Madrigal.docx).
-
+For the full list of settings, refer to the full protocol [HERE](https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardDetector_Protocol_Madrigal.docx). 
 
 ## Step 2 - Extract events in PAMGuard Viewer Mode
 
-Manually analyze detections in PAMGuard Viewer Mode. Record start and end times of each "species" encounter based on the Whistle & Moan Detector panel. Blackfish can be distinguished from delphinid from their frequency difference (image below)
+1. Open PAMGuard Viewer Mode to manually analyze detections. 
+2. Import audio so you can view spectrograms. Settings > Sound Acquisition. Check "Use offline files" box. Browse and find location of audio, Click OK.
+3. Open "Spectrogram" tab and if you don't see the spectrogram right away (click on blue right arrows in the lower right hand corner) and it will usually start working if it is delayed. Increase time window to 1 minute (using up/down arrows in lower right hand corner). Make sure this is consistent with the Click Detector. Click on "Click Detector" tab, increase time to 1 minute (using up/down arrows in lower right hand corner). [If the time windows don't match, they won't synchronize and move together.] Before proceeding, confirm that date/time in the upper left hand corner is the same for each tab.
+4. Minimize all panels except for 3 panels: Click Detector - Clicks, Whistle and Moan Detector - Contours and Burst pulse - Contours
+5. Now you are ready to manually review! 
+*Record start and end times of each "species" encounter based on the **Whistle & Moan Detector panel**. Blackfish can be distinguished from delphinid from their frequency difference (image below)
 
 ![DetectorExample](https://user-images.githubusercontent.com/122486328/217707127-bc580b89-17da-4557-b6b5-49bc35e35217.png)
 
