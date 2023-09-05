@@ -47,20 +47,20 @@ For the full list of settings, refer to the full protocol [HERE](https://github.
 * MDS_humpbackdelphinidsonar
 
 6. Input times into a CSV file. Format must match example template (5 columns: start, end, species, id, sr, dB). All times are in UTC. Refer to the [Quick and Easy Protocol (https://github.com/brimadrigal/hawaiiblackfish/blob/main/PAMGuardProcess_Quick%26Easy_Protocol_Madrigal.docx) 
-7. Save csv name as deployment_"Events"_"odontocetes" [e.g., HI04_02_Events_odontocetes]
-8. Create a csv file version that has 3 hour or less bins so PAMpal can process. Rename - deployment_"Events"_"odontocetes_3hr". [e.g., HI04_02_Events_odontocetes_3hr] This will be the final file input into the PAMpal code. 
+7. Save csv name as deployment_"Events"_"blackfish" [e.g., HI04_02_Events_blackfish.csv]
+8. Create a csv file version that has 3 hour or less bins so PAMpal can process. Rename to: deployment_"Events"_"blackfish_3hr". [e.g., HI04_02_Events_blackfish_3hr]. Edit the "Event" column of the csv file - since the event duration [end times - start time] must be <3 hours to be processed properly, if an event is split into two denote using an alphanumerical format. e.g. 1a, 1b - both in event 1 but the duration is split between part a and part b. This will be the final file input into the PAMpal code. 
 
 ![table_example](https://user-images.githubusercontent.com/122486328/217706834-d74f7964-aed4-49a9-83f3-257028a32c25.PNG)
 
 ## Step 3 - PAMpal (Data Packaging/Plotting of Detections)
-Open the R project **_Analysis.Rproj_**
+Open the R project **_Analysis.Rproj_** for Template Code
 [Location: DISSERTATION > CHAP 3 > Analysis]
 
 **Code Workflow**
 
 _**STEP 3A.**_
-Open **_00_create_acoustic_study.R_**
-For a new deployment - modify location of data (dB), location of binaries (bin), and location of csv file with events (events). Rename each file with "_deployment" at the end [e.g. 00_create_acoustic_study_HI04_02.R]
+Open **_00_create_acoustic_study.R_** [There is an individual version for each deployment in the PAMpal folder in the corresponding deployment folder on the specific site hard drive.]
+For a new deployment - modify location of data (dB), location of binaries (bin), and location of csv file with events (events). Edit the final line of code to rename output variable to match site/deployment and change the id value to site/deployment. Rename each R file with "_deployment" at the end [e.g. 00_create_acoustic_study_HI04_02.R]
 
 Once you have run the code and have your data file, save as a workspace (RData file) so you can open it easily and quickly since it takes approx. 6 hours to recreate because there are so many detections (millions of detections in a single deployment). For Kauai HI04_02 test deployment, open **_Datafile_odontoceteonly_2.16.23.RData_** which includes both an acoustic study for the blackfish/delphinid (data) and the melon-headed whale data (data_peps). **_00_create_acoustic_study_pepsonly.R_** can be used to extract peps data only. Name .RData file as "Data"_deployment_"Date created" [e.g. Data_HI04_02_2.16.23.RData]
 
